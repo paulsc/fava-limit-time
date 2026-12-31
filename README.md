@@ -10,7 +10,7 @@ filter means **this year**.
 ## Installation
 
 ```bash
-uv pip install git+https://github.com/paulsc/fava-default-time
+uv pip install git+https://github.com/paulsc/fava-limit-time
 ```
 
 ## Usage
